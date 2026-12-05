@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" fill="none">
+  <!-- Minimalist dark monochrome shield + layered strata/signal motif matching portfolio card backgrounds -->
+  <path d="M256 44L84 112V244C84 352 157 440 256 472C355 440 428 352 428 244V112L256 44Z"
+        stroke="#141618" stroke-width="26" stroke-linejoin="round"/>
+  <!-- Three stacked strata layers inside the shield -->
+  <path d="M156 205L256 155L356 205L256 255L156 205Z"
+        fill="#141618"/>
+  <path d="M156 266L256 316L356 266"
+        stroke="#141618" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M176 324L256 364L336 324"
+        stroke="#141618" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

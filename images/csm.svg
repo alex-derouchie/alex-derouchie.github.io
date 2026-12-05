@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" fill="none">
+  <!-- Minimalist dark monochrome certification rosette + sprint cycle motif -->
+  <circle cx="256" cy="224" r="132" stroke="#141618" stroke-width="26"/>
+  <path d="M204 224C204 195 227 172 256 172C285 172 308 195 308 224C308 253 285 276 256 276H188"
+        stroke="#141618" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M214 252L184 276L214 300"
+        stroke="#141618" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M188 338L160 456L256 414L352 456L324 338"
+        stroke="#141618" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

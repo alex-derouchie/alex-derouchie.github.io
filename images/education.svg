@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" fill="none">
+  <!-- Minimalist dark monochrome graduation cap matching portfolio card backgrounds -->
+  <path d="M256 108L48 204L256 300L464 204L256 108Z"
+        fill="#141618"/>
+  <path d="M128 252V354C128 386 185 416 256 416C327 416 384 386 384 354V252"
+        stroke="#141618" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M424 224V340"
+        stroke="#141618" stroke-width="22" stroke-linecap="round"/>
+  <circle cx="424" cy="358" r="18" fill="#141618"/>
+</svg>

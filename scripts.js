@@ -1,27 +1,26 @@
 window.onload = function () {
     writeIntroText();
-}
+};
 
 function writeIntroText() {
     setTimeout(function () {
-        fading("intro-hi")
+        fading("intro-hi");
     }, 250);
     setTimeout(function () {
-        fading("intro-name")
+        fading("intro-name");
     }, 1200);
-    ;
 }
 
 function fading(elem) {
     var increment = 0.045;
     var opacity = 0;
     var instance = window.setInterval(function () {
-        document.getElementById(elem).style.opacity = opacity
+        document.getElementById(elem).style.opacity = opacity;
         opacity = opacity + increment;
         if (opacity > 1) {
             window.clearInterval(instance);
         }
-    }, 50)
+    }, 50);
 }
 
 var dropped = false;
@@ -38,26 +37,34 @@ window.addEventListener('scroll', function () {
 
 var ready = true;
 function handleNavBackground() {
-
     if (ready) {
         if (window.pageYOffset <= 300) {
             nav.classList.toggle('navbar-darker');
         }
         dropped = !dropped;
 
-        //Debounce
+        // Debounce
         ready = false;
         setTimeout(function () {
             ready = true;
         }, 200);
     }
-
 }
 
-$('a').click(function () {
-    $('html, body').animate({
-        scrollTop: $($(this).attr('href')).offset().top - 500
-    }, 500);
-
-    return false;
+// Smooth-scroll only non-collapse in-page anchor links so mailto, tel, external, PDF, and Bootstrap collapse links work normally.
+document.querySelectorAll('a[href^="#"]:not([data-bs-toggle])').forEach(function (anchor) {
+    anchor.addEventListener('click', function (e) {
+        var targetSelector = this.getAttribute('href');
+        if (!targetSelector || targetSelector === '#') {
+            return;
+        }
+        var target = document.querySelector(targetSelector);
+        if (!target) {
+            return;
+        }
+        e.preventDefault();
+        var navHeight = nav ? nav.offsetHeight : 0;
+        var top = target.getBoundingClientRect().top + window.pageYOffset - navHeight - 20;
+        window.scrollTo({ top: Math.max(0, top), behavior: 'smooth' });
+    });
 });
